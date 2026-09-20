@@ -197,6 +197,16 @@ body {
   border-color: #4a8a68;
 }
 
+.app-bar-cta-aop {
+  background: #2d5f8f;
+  border-color: #4a7aab;
+}
+
+.app-bar-cta-aop:hover {
+  background: #3570a8;
+  border-color: #5a8fbf;
+}
+
 .app-bar-cta-ghost:hover {
   background: rgba(255, 255, 255, 0.1);
   color: #ffffff;
@@ -261,6 +271,17 @@ body {
 /* ── Hero ── */
 .hero {
   margin-bottom: 1.75rem;
+}
+
+.hero-promo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  margin: 0 0 1.35rem;
+}
+
+.hero-promo-grid .hero-free-trial {
+  margin: 0;
 }
 
 .hero-free-trial {
@@ -1761,6 +1782,10 @@ body {
 }
 
 @media (max-width: 960px) {
+  .hero-promo-grid {
+    grid-template-columns: 1fr;
+  }
+
   .hero-free-trial {
     text-align: center;
   }
