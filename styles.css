@@ -1776,6 +1776,25 @@ body {
   color: #5a6478;
 }
 
+.footer-local {
+  margin: 0.15rem 0 0;
+  flex: 1 1 100%;
+  padding-left: 2rem;
+  font-size: 0.66rem;
+  line-height: 1.55;
+  color: #5a6478;
+}
+
+.footer-local a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.footer-local a:hover {
+  color: var(--text);
+}
+
 .footer-inquiry {
   font-size: 0.82rem;
   color: #9a9a9a;
