@@ -2,6 +2,37 @@
   var form = document.getElementById("inquiry-form");
   if (!form) return;
 
+  var toggle = document.getElementById("inquiry-toggle");
+  var body = document.getElementById("inquiry-body");
+
+  function setInquiryOpen(open) {
+    if (!toggle || !body) return;
+    body.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "문의 양식 닫기" : "문의하기";
+  }
+
+  function openInquiryFromHash() {
+    if ((location.hash || "").replace(/^#/, "") === "inquiry") {
+      setInquiryOpen(true);
+    }
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      setInquiryOpen(body ? body.hidden : true);
+    });
+  }
+
+  document.querySelectorAll('a[href="#inquiry"]').forEach(function (link) {
+    link.addEventListener("click", function () {
+      setInquiryOpen(true);
+    });
+  });
+
+  window.addEventListener("hashchange", openInquiryFromHash);
+  openInquiryFromHash();
+
   var errorEl = document.getElementById("inquiry-error");
   var resultEl = document.getElementById("inquiry-result");
   var copyEl = document.getElementById("inquiry-copy");

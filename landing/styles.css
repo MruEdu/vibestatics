@@ -358,6 +358,29 @@ h3 {
   box-shadow: 0 1px 0 rgba(36, 49, 64, 0.03);
 }
 
+.inquiry-toggle {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.inquiry-toggle:hover {
+  background: #275c5a;
+}
+
+.inquiry-body[hidden] {
+  display: none;
+}
+
+.inquiry-body {
+  margin-top: 18px;
+}
+
 .inquiry-lead {
   margin: 0 0 20px;
   max-width: 42em;
@@ -416,6 +439,7 @@ h3 {
 .inquiry-field select:focus-visible,
 .inquiry-field textarea:focus-visible,
 .inquiry-copy:focus-visible,
+.inquiry-toggle:focus-visible,
 .inquiry-submit:focus-visible,
 .inquiry-retry:focus-visible,
 .inquiry-result a:focus-visible {

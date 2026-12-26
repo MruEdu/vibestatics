@@ -188,6 +188,10 @@
             <p>전화 예약 바랍니다.</p>
             <ul class="news-contact">
               <li>
+                <span class="contact-label">장소 전화</span>
+                <a href="tel:03180943105">031-8094-3105</a>
+              </li>
+              <li>
                 <span class="contact-label">전화</span>
                 <a href="tel:01031056999">010-3105-6999</a>
               </li>
@@ -214,6 +218,8 @@
         <p class="kicker">문의</p>
         <h2 id="inquiry-heading">문의 양식</h2>
         <div class="inquiry-panel">
+          <button class="inquiry-toggle" id="inquiry-toggle" type="button" aria-expanded="false" aria-controls="inquiry-body">문의하기</button>
+          <div class="inquiry-body" id="inquiry-body" hidden>
           <p class="inquiry-lead">상담 문의, 논문 지도, 특강 요청을 남겨 주세요. 보내기를 누르면 이메일 앱이 열리고, 내용을 확인한 뒤 직접 보내시면 됩니다.</p>
           <form class="inquiry-form" id="inquiry-form" novalidate>
             <div class="inquiry-field">
@@ -260,6 +266,7 @@
             </p>
             <label for="inquiry-copy">작성된 문의</label>
             <textarea id="inquiry-copy" class="inquiry-copy" readonly rows="10"></textarea>
+          </div>
           </div>
         </div>
       </div>
