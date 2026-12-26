@@ -627,9 +627,14 @@ h3 {
 }
 
 .contact-label {
-  min-width: 4.5em;
+  min-width: 5.5em;
   color: var(--muted);
   font-size: 14px;
+}
+
+.contact-list span:not(.contact-label) {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .contact a {
