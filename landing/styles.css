@@ -661,6 +661,13 @@ h3 {
   font-weight: 600;
 }
 
+.contact-sub {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
 .contact a {
   color: var(--ink);
   font-weight: 600;
