@@ -278,6 +278,17 @@ h3 {
   margin: 0 0 12px;
 }
 
+.news-brief {
+  margin: 0;
+  padding-left: 1.15em;
+  color: var(--muted);
+  max-width: 42em;
+}
+
+.news-brief li + li {
+  margin-top: 8px;
+}
+
 .news-item p {
   margin: 0 0 10px;
   max-width: 42em;
