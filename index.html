@@ -51,7 +51,7 @@
     (function () {
       var hash = (location.hash || "").replace(/^#/, "");
       if (!hash) return;
-      var stay = { main: 1, about: 1, news: 1, tools: 1, books: 1, contact: 1 };
+      var stay = { main: 1, about: 1, news: 1, inquiry: 1, tools: 1, books: 1, contact: 1 };
       if (stay[hash]) return;
       var moved = {
         download: 1,
@@ -94,6 +94,7 @@
       <nav class="top-nav" aria-label="바로가기">
         <a href="#about">소개</a>
         <a href="#news">소식</a>
+        <a href="#inquiry">문의 양식</a>
         <a href="#tools">도구</a>
         <a href="#books">책</a>
         <a href="#contact">문의</a>
@@ -163,6 +164,62 @@
               </li>
             </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquiry" id="inquiry" aria-labelledby="inquiry-heading">
+      <div class="wrap">
+        <p class="kicker">문의</p>
+        <h2 id="inquiry-heading">문의 양식</h2>
+        <div class="inquiry-panel">
+          <p class="inquiry-lead">상담 문의, 논문 지도, 특강 요청을 남겨 주세요. 보내기를 누르면 이메일 앱이 열리고, 내용을 확인한 뒤 직접 보내시면 됩니다.</p>
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="inquiry-field">
+              <label for="inquiry-type">문의 종류 <span class="inquiry-required">필수</span></label>
+              <select id="inquiry-type" name="type" required>
+                <option value="">선택해 주세요</option>
+                <option value="상담 문의">상담 문의</option>
+                <option value="논문 지도">논문 지도</option>
+                <option value="특강 요청">특강 요청</option>
+              </select>
+            </div>
+            <div class="inquiry-field">
+              <label for="inquiry-name">이름 <span class="inquiry-required">필수</span></label>
+              <input id="inquiry-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="inquiry-field">
+              <label for="inquiry-contact">연락처 <span class="inquiry-required">필수</span></label>
+              <input id="inquiry-contact" name="contact" type="text" autocomplete="tel" required />
+            </div>
+            <div class="inquiry-field">
+              <label for="inquiry-audience">대상 <span class="inquiry-required">필수</span></label>
+              <input id="inquiry-audience" name="audience" type="text" required placeholder="예: 중학생, 학부모, 석사 과정" />
+            </div>
+            <fieldset class="inquiry-field inquiry-mode">
+              <legend>진행 방식 <span class="inquiry-required">필수</span></legend>
+              <div class="inquiry-choices">
+                <label><input type="radio" name="mode" value="온라인" required /> 온라인</label>
+                <label><input type="radio" name="mode" value="오프라인" /> 오프라인</label>
+                <label><input type="radio" name="mode" value="상관없음" /> 상관없음</label>
+              </div>
+            </fieldset>
+            <div class="inquiry-field">
+              <label for="inquiry-message">문의 내용 <span class="inquiry-required">필수</span></label>
+              <textarea id="inquiry-message" name="message" rows="6" required></textarea>
+            </div>
+            <p class="inquiry-error" id="inquiry-error" hidden></p>
+            <button class="inquiry-submit" type="submit">이메일로 보내기</button>
+          </form>
+          <div class="inquiry-result" id="inquiry-result" hidden>
+            <p class="inquiry-note" id="inquiry-note">이메일 앱이 열리면 내용을 확인한 뒤 보내기를 눌러 주세요. 이 페이지는 문의를 저장하지 않습니다.</p>
+            <p class="inquiry-fallback-lead">메일 앱이 열리지 않으면 아래 내용을 복사해 <a href="mailto:hyc6999@gmail.com">hyc6999@gmail.com</a>으로 보내 주세요.</p>
+            <p class="inquiry-retry-wrap">
+              <a class="inquiry-retry" id="inquiry-mailto" href="mailto:hyc6999@gmail.com">메일 앱 다시 열기</a>
+            </p>
+            <label for="inquiry-copy">작성된 문의</label>
+            <textarea id="inquiry-copy" class="inquiry-copy" readonly rows="10"></textarea>
+          </div>
         </div>
       </div>
     </section>
@@ -302,5 +359,6 @@
       </p>
     </div>
   </footer>
+  <script src="landing/inquiry.js" defer></script>
 </body>
 </html>

@@ -159,6 +159,7 @@ h3 {
 .hero,
 .about,
 .news,
+.inquiry,
 .tools,
 .books,
 .contact {
@@ -213,6 +214,7 @@ h3 {
 
 .about .wrap,
 .news .wrap,
+.inquiry .wrap,
 .tools .wrap,
 .books .wrap,
 .contact .wrap {
@@ -300,6 +302,148 @@ h3 {
 .news-contact a {
   color: var(--ink);
   font-weight: 600;
+}
+
+.inquiry {
+  padding: 20px 0 8px;
+}
+
+.inquiry-panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 24px 26px;
+  box-shadow: 0 1px 0 rgba(36, 49, 64, 0.03);
+}
+
+.inquiry-lead {
+  margin: 0 0 20px;
+  max-width: 42em;
+  color: var(--muted);
+}
+
+.inquiry-form {
+  display: grid;
+  gap: 16px;
+}
+
+.inquiry-field {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.inquiry-field label,
+.inquiry-field legend,
+.inquiry-result label {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.inquiry-required {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.inquiry-field input[type="text"],
+.inquiry-field select,
+.inquiry-field textarea,
+.inquiry-copy {
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.inquiry-field textarea,
+.inquiry-copy {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.inquiry-field input[type="text"]:focus-visible,
+.inquiry-field select:focus-visible,
+.inquiry-field textarea:focus-visible,
+.inquiry-copy:focus-visible,
+.inquiry-submit:focus-visible,
+.inquiry-retry:focus-visible,
+.inquiry-result a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.inquiry-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.inquiry-choices label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.inquiry-error {
+  margin: 0;
+  color: #8a3b2a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.inquiry-submit {
+  justify-self: start;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.inquiry-submit:hover {
+  background: #275c5a;
+}
+
+.inquiry-error[hidden],
+.inquiry-result[hidden] {
+  display: none;
+}
+
+.inquiry-result {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+  display: grid;
+  gap: 10px;
+}
+
+.inquiry-note,
+.inquiry-fallback-lead,
+.inquiry-retry-wrap {
+  margin: 0;
+  color: var(--muted);
+}
+
+.inquiry-result a {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.inquiry-retry {
+  display: inline-flex;
 }
 
 .tools,
@@ -479,6 +623,7 @@ h3 {
 .card-link:focus-visible,
 .contact a:focus-visible,
 .news-contact a:focus-visible,
+.inquiry-result a:focus-visible,
 .brand:focus-visible,
 .top-nav a:focus-visible,
 .foot a:focus-visible {
@@ -533,6 +678,7 @@ h3 {
   .hero,
   .about,
   .news,
+  .inquiry,
   .tools,
   .books,
   .contact {
@@ -552,6 +698,7 @@ h3 {
   .book-card,
   .about-panel,
   .news-item,
+  .inquiry-panel,
   .contact-panel {
     border-radius: 16px;
   }
@@ -560,6 +707,7 @@ h3 {
   .book-body,
   .about-panel,
   .news-item,
+  .inquiry-panel,
   .contact-panel {
     padding: 18px 16px 20px;
   }
