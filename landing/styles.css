@@ -158,6 +158,7 @@ h3 {
 
 .hero,
 .about,
+.news,
 .tools,
 .books,
 .contact {
@@ -211,6 +212,7 @@ h3 {
 }
 
 .about .wrap,
+.news .wrap,
 .tools .wrap,
 .books .wrap,
 .contact .wrap {
@@ -239,6 +241,65 @@ h3 {
   color: var(--ink) !important;
   font-weight: 700;
   font-size: 16px;
+}
+
+.news {
+  padding: 20px 0 8px;
+}
+
+.news-list {
+  display: grid;
+  gap: 16px;
+}
+
+.news-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 24px 26px;
+  box-shadow: 0 1px 0 rgba(36, 49, 64, 0.03);
+}
+
+.news-meta {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.news-item h3 {
+  margin: 0 0 12px;
+}
+
+.news-item p {
+  margin: 0 0 10px;
+  max-width: 42em;
+  color: var(--muted);
+}
+
+.news-item p:last-of-type {
+  margin-bottom: 0;
+}
+
+.news-contact {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px dashed var(--line);
+  display: grid;
+  gap: 10px;
+}
+
+.news-contact li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: baseline;
+}
+
+.news-contact a {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .tools,
@@ -417,6 +478,7 @@ h3 {
 .book-cover:focus-visible,
 .card-link:focus-visible,
 .contact a:focus-visible,
+.news-contact a:focus-visible,
 .brand:focus-visible,
 .top-nav a:focus-visible,
 .foot a:focus-visible {
@@ -470,6 +532,7 @@ h3 {
 
   .hero,
   .about,
+  .news,
   .tools,
   .books,
   .contact {
@@ -488,6 +551,7 @@ h3 {
   .card,
   .book-card,
   .about-panel,
+  .news-item,
   .contact-panel {
     border-radius: 16px;
   }
@@ -495,6 +559,7 @@ h3 {
   .card-body,
   .book-body,
   .about-panel,
+  .news-item,
   .contact-panel {
     padding: 18px 16px 20px;
   }

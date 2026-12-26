@@ -51,7 +51,7 @@
     (function () {
       var hash = (location.hash || "").replace(/^#/, "");
       if (!hash) return;
-      var stay = { main: 1, about: 1, tools: 1, books: 1, contact: 1 };
+      var stay = { main: 1, about: 1, news: 1, tools: 1, books: 1, contact: 1 };
       if (stay[hash]) return;
       var moved = {
         download: 1,
@@ -93,6 +93,7 @@
       </a>
       <nav class="top-nav" aria-label="바로가기">
         <a href="#about">소개</a>
+        <a href="#news">소식</a>
         <a href="#tools">도구</a>
         <a href="#books">책</a>
         <a href="#contact">문의</a>
@@ -130,9 +131,38 @@
         <h2 id="about-heading">현용찬</h2>
         <div class="about-panel">
           <p class="about-role">바이브스타틱스 대표 · 교육학 박사</p>
-          <p>평택을 중심으로 활동합니다.</p>
-          <p>남서울대학교에서 교육방법및교육공학, 대학생의인간관계심리학, 디지털교육 등을 강의했습니다.</p>
-          <p>2027년 3월부터 평택대학교에서 교육학개론과 교육심리학을 강의할 예정입니다.</p>
+          <p>남서울대학교에 출강하고 있으며, 2027년 3월부터 평택대학교 출강이 예정되어 있습니다. 평택대학교에서는 교육학개론과 교육심리학을 강의할 예정입니다.</p>
+          <p>주요 강의 과목은 교육방법및교육공학, 연구방법론(교육의 양적연구방법), 디지털교육, 대학생의인간관계심리학 등입니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="news" aria-labelledby="news-heading">
+      <div class="wrap">
+        <p class="kicker">안내</p>
+        <h2 id="news-heading">소식</h2>
+        <div class="news-list">
+          <article class="news-item">
+            <p class="news-meta">2027년 1월부터</p>
+            <h3>겨울방학 특강</h3>
+            <p>2027년 1월부터 진행합니다.</p>
+            <p>대상은 중학생부터 예비 대학생까지입니다. 학부모 상담도 가능합니다.</p>
+            <p>학습 멘탈 상담, 연구방법, 논문 지도를 합니다.</p>
+            <p>석사·박사 과정은 사회과학 분야의 학위 논문과 학술지 논문 지도, 대학원 생활 상담을 합니다.</p>
+            <p>요청하시면 관련 분야 출장 특강과 『기적의 학습 멘탈 수업』 저자 특강도 가능합니다.</p>
+            <p>온라인과 오프라인 모두 가능합니다.</p>
+            <p>전화 예약 바랍니다.</p>
+            <ul class="news-contact">
+              <li>
+                <span class="contact-label">전화</span>
+                <a href="tel:01031056999">010-3105-6999</a>
+              </li>
+              <li>
+                <span class="contact-label">이메일</span>
+                <a href="mailto:hyc6999@gmail.com">hyc6999@gmail.com</a>
+              </li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
