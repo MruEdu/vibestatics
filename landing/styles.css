@@ -148,8 +148,26 @@ h3 {
 }
 
 h1 {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   font-size: clamp(28px, 4.4vw, 42px);
+}
+
+.hero-slogan {
+  margin: 0 0 8px;
+  max-width: 18em;
+  color: var(--ink);
+  font-size: clamp(18px, 2.2vw, 22px);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+
+.hero-path {
+  margin: 0 0 14px;
+  max-width: 32em;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
 }
 
 h2 {
@@ -929,6 +947,14 @@ h3 {
 
   .hero {
     padding-top: 28px;
+  }
+
+  .hero-slogan {
+    font-size: 18px;
+  }
+
+  .hero-path {
+    font-size: 14px;
   }
 
   .hero-lead {
