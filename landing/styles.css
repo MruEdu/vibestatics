@@ -355,22 +355,6 @@ h3 {
   color: var(--muted);
 }
 
-.report-actions {
-  margin: 8px 0 0;
-}
-
-.report-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  text-decoration: none;
-  font-weight: 600;
-}
-
 .report-section {
   margin-top: 36px;
 }
@@ -382,14 +366,6 @@ h3 {
 .report-section ul {
   margin: 0 0 14px;
   padding-left: 1.2em;
-}
-
-.report-frame {
-  width: 100%;
-  height: min(80vh, 920px);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: #fff;
 }
 
 @media (max-width: 760px) {
