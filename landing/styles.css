@@ -295,6 +295,118 @@ h3 {
   margin-top: 8px;
 }
 
+.news-item a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.report-page {
+  padding: 36px 0 64px;
+}
+
+.report-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.report-cover {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.report-copy h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.report-sub,
+.report-copy p,
+.report-section p,
+.report-section li {
+  color: var(--muted);
+}
+
+.report-facts {
+  margin: 22px 0;
+  display: grid;
+  gap: 10px;
+}
+
+.report-facts div {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  gap: 8px;
+}
+
+.report-facts dt {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.report-facts dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.report-actions {
+  margin: 8px 0 0;
+}
+
+.report-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.report-section {
+  margin-top: 36px;
+}
+
+.report-section h2 {
+  margin: 0 0 12px;
+}
+
+.report-section ul {
+  margin: 0 0 14px;
+  padding-left: 1.2em;
+}
+
+.report-frame {
+  width: 100%;
+  height: min(80vh, 920px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+@media (max-width: 760px) {
+  .report-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .report-copy h1 {
+    font-size: 24px;
+  }
+
+  .report-facts div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
 .news-item p {
   margin: 0 0 10px;
   max-width: 42em;
